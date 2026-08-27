@@ -1,11 +1,5 @@
-<<<<<<< HEAD
+#Meu primeiro repositório GitHub
 
-# Maria Júlia
-
-# Gabriel Pereira
-
-=======
-
-# Otávio Pereira
-
-> > > > > > > e66f575655e54dc9e72a131c48342330efcc9895
+- Gabriel Pereira
+- Maria Julia 
+- Otávio Pereira 
